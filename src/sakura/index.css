@@ -548,47 +548,51 @@ html {
     color: var(--el-text-color-primary);
 }
 
-.el-table .el-table-fixed-column--left,
-.el-table .el-table-fixed-column--right {
+html .el-table .el-table__body td.el-table__cell.el-table-fixed-column--left,
+html .el-table .el-table__body td.el-table__cell.el-table-fixed-column--right,
+html .el-table .el-table__footer td.el-table__cell.el-table-fixed-column--left,
+html .el-table .el-table__footer td.el-table__cell.el-table-fixed-column--right {
     background-color: #ffffff !important;
 }
 
-.el-table--striped .el-table__body tr.el-table__row--striped td.el-table-fixed-column--left,
-.el-table--striped .el-table__body tr.el-table__row--striped td.el-table-fixed-column--right {
+html .el-table--striped .el-table__body tr.el-table__row--striped td.el-table__cell.el-table-fixed-column--left,
+html .el-table--striped .el-table__body tr.el-table__row--striped td.el-table__cell.el-table-fixed-column--right {
     background-color: #fff8fa !important;
 }
 
-.el-table thead th.el-table-fixed-column--left,
-.el-table thead th.el-table-fixed-column--right {
+html .el-table .el-table__header th.el-table__cell.el-table-fixed-column--left,
+html .el-table .el-table__header th.el-table__cell.el-table-fixed-column--right {
     background-color: #fdf1f5 !important;
 }
 
-.el-table__body tr.hover-row > td.el-table-fixed-column--left,
-.el-table__body tr.hover-row > td.el-table-fixed-column--right,
-.el-table__body tr:hover > td.el-table-fixed-column--left,
-.el-table__body tr:hover > td.el-table-fixed-column--right {
+html .el-table .el-table__body tr.hover-row > td.el-table__cell.el-table-fixed-column--left,
+html .el-table .el-table__body tr.hover-row > td.el-table__cell.el-table-fixed-column--right,
+html .el-table .el-table__body tr:hover > td.el-table__cell.el-table-fixed-column--left,
+html .el-table .el-table__body tr:hover > td.el-table__cell.el-table-fixed-column--right {
     background-color: #fce8ef !important;
 }
 
-html.dark .el-table .el-table-fixed-column--left,
-html.dark .el-table .el-table-fixed-column--right {
+html.dark .el-table .el-table__body td.el-table__cell.el-table-fixed-column--left,
+html.dark .el-table .el-table__body td.el-table__cell.el-table-fixed-column--right,
+html.dark .el-table .el-table__footer td.el-table__cell.el-table-fixed-column--left,
+html.dark .el-table .el-table__footer td.el-table__cell.el-table-fixed-column--right {
     background-color: #241a20 !important;
 }
 
-html.dark .el-table--striped .el-table__body tr.el-table__row--striped td.el-table-fixed-column--left,
-html.dark .el-table--striped .el-table__body tr.el-table__row--striped td.el-table-fixed-column--right {
+html.dark .el-table--striped .el-table__body tr.el-table__row--striped td.el-table__cell.el-table-fixed-column--left,
+html.dark .el-table--striped .el-table__body tr.el-table__row--striped td.el-table__cell.el-table-fixed-column--right {
     background-color: #2a1e25 !important;
 }
 
-html.dark .el-table thead th.el-table-fixed-column--left,
-html.dark .el-table thead th.el-table-fixed-column--right {
+html.dark .el-table .el-table__header th.el-table__cell.el-table-fixed-column--left,
+html.dark .el-table .el-table__header th.el-table__cell.el-table-fixed-column--right {
     background-color: #30232b !important;
 }
 
-html.dark .el-table__body tr.hover-row > td.el-table-fixed-column--left,
-html.dark .el-table__body tr.hover-row > td.el-table-fixed-column--right,
-html.dark .el-table__body tr:hover > td.el-table-fixed-column--left,
-html.dark .el-table__body tr:hover > td.el-table-fixed-column--right {
+html.dark .el-table .el-table__body tr.hover-row > td.el-table__cell.el-table-fixed-column--left,
+html.dark .el-table .el-table__body tr.hover-row > td.el-table__cell.el-table-fixed-column--right,
+html.dark .el-table .el-table__body tr:hover > td.el-table__cell.el-table-fixed-column--left,
+html.dark .el-table .el-table__body tr:hover > td.el-table__cell.el-table-fixed-column--right {
     background-color: #382932 !important;
 }
 

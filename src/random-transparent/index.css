@@ -252,9 +252,13 @@ body::after {
 }
 
 .el-table th.el-table__cell,
-.el-table tr,
-.el-table td.el-table__cell {
+.el-table .el-table__body tr {
     background-color: transparent !important;
+}
+
+.el-table .el-table__body tr.hover-row > td.el-table__cell,
+.el-table .el-table__body tr:hover > td.el-table__cell {
+    background-color: var(--el-table-row-hover-bg-color) !important;
 }
 
 .el-table th.el-table__cell {
@@ -302,14 +306,14 @@ body::after {
     background-color: var(--ani-rss-table-fixed-right-stripe-bg, transparent) !important;
 }
 
-.el-table__body tr.hover-row > td.el-table-fixed-column--left,
-.el-table--enable-row-hover .el-table__body tr:hover > td.el-table-fixed-column--left {
-    background-color: var(--ani-rss-table-fixed-left-hover-bg, transparent) !important;
+.el-table .el-table__body tr.hover-row > td.el-table__cell.el-table-fixed-column--left,
+.el-table .el-table__body tr:hover > td.el-table__cell.el-table-fixed-column--left {
+    background-color: var(--ani-rss-table-fixed-left-hover-bg, var(--el-table-row-hover-bg-color)) !important;
 }
 
-.el-table__body tr.hover-row > td.el-table-fixed-column--right,
-.el-table--enable-row-hover .el-table__body tr:hover > td.el-table-fixed-column--right {
-    background-color: var(--ani-rss-table-fixed-right-hover-bg, transparent) !important;
+.el-table .el-table__body tr.hover-row > td.el-table__cell.el-table-fixed-column--right,
+.el-table .el-table__body tr:hover > td.el-table__cell.el-table-fixed-column--right {
+    background-color: var(--ani-rss-table-fixed-right-hover-bg, var(--el-table-row-hover-bg-color)) !important;
 }
 
 @media (max-width: 560px) {
