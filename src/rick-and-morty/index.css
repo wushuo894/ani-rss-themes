@@ -451,7 +451,7 @@ h3 {
 .el-table {
     --el-table-bg-color: transparent;
     --el-table-tr-bg-color: transparent;
-    --el-table-header-bg-color: var(--rnm-table-fixed-header-bg);
+    --el-table-header-bg-color: transparent;
     --el-table-row-hover-bg-color: rgba(0, 166, 196, 0.08);
     --el-table-border-color: var(--rnm-border);
     --el-table-text-color: var(--rnm-ink);
@@ -461,7 +461,7 @@ h3 {
 }
 
 .el-table th.el-table__cell {
-    background-color: var(--rnm-table-fixed-header-bg) !important;
+    background-color: transparent !important;
     color: var(--rnm-ink) !important;
 }
 
@@ -474,28 +474,55 @@ h3 {
     background-color: var(--el-table-row-hover-bg-color) !important;
 }
 
+.el-table:is(.is-scrolling-middle, .is-scrolling-right) {
+    --rnm-table-fixed-left-bg: var(--rnm-table-fixed-bg);
+    --rnm-table-fixed-left-stripe-bg: var(--rnm-table-fixed-stripe-bg);
+    --rnm-table-fixed-left-header-bg: var(--rnm-table-fixed-bg);
+    --rnm-table-fixed-left-hover-bg: var(--rnm-table-fixed-hover-bg);
+}
+
+.el-table:is(.is-scrolling-middle, .is-scrolling-left) {
+    --rnm-table-fixed-right-bg: var(--rnm-table-fixed-bg);
+    --rnm-table-fixed-right-stripe-bg: var(--rnm-table-fixed-stripe-bg);
+    --rnm-table-fixed-right-header-bg: var(--rnm-table-fixed-bg);
+    --rnm-table-fixed-right-hover-bg: var(--rnm-table-fixed-hover-bg);
+}
+
+.el-table .el-table__header th.el-table__cell.el-table-fixed-column--left {
+    background-color: var(--rnm-table-fixed-left-header-bg, transparent) !important;
+}
+
+.el-table .el-table__header th.el-table__cell.el-table-fixed-column--right,
+.el-table .el-table__header .el-table__fixed-right-patch {
+    background-color: var(--rnm-table-fixed-right-header-bg, transparent) !important;
+}
+
 .el-table .el-table__body td.el-table__cell.el-table-fixed-column--left,
+.el-table .el-table__footer td.el-table__cell.el-table-fixed-column--left {
+    background-color: var(--rnm-table-fixed-left-bg, transparent) !important;
+}
+
 .el-table .el-table__body td.el-table__cell.el-table-fixed-column--right,
-.el-table .el-table__footer td.el-table__cell.el-table-fixed-column--left,
 .el-table .el-table__footer td.el-table__cell.el-table-fixed-column--right {
-    background-color: var(--rnm-table-fixed-bg) !important;
+    background-color: var(--rnm-table-fixed-right-bg, transparent) !important;
 }
 
-.el-table--striped .el-table__body tr.el-table__row--striped td.el-table__cell.el-table-fixed-column--left,
+.el-table--striped .el-table__body tr.el-table__row--striped td.el-table__cell.el-table-fixed-column--left {
+    background-color: var(--rnm-table-fixed-left-stripe-bg, transparent) !important;
+}
+
 .el-table--striped .el-table__body tr.el-table__row--striped td.el-table__cell.el-table-fixed-column--right {
-    background-color: var(--rnm-table-fixed-stripe-bg) !important;
-}
-
-.el-table .el-table__header th.el-table__cell.el-table-fixed-column--left,
-.el-table .el-table__header th.el-table__cell.el-table-fixed-column--right {
-    background-color: var(--rnm-table-fixed-header-bg) !important;
+    background-color: var(--rnm-table-fixed-right-stripe-bg, transparent) !important;
 }
 
 .el-table .el-table__body tr.hover-row > td.el-table__cell.el-table-fixed-column--left,
+.el-table .el-table__body tr:hover > td.el-table__cell.el-table-fixed-column--left {
+    background-color: var(--rnm-table-fixed-left-hover-bg, var(--el-table-row-hover-bg-color)) !important;
+}
+
 .el-table .el-table__body tr.hover-row > td.el-table__cell.el-table-fixed-column--right,
-.el-table .el-table__body tr:hover > td.el-table__cell.el-table-fixed-column--left,
 .el-table .el-table__body tr:hover > td.el-table__cell.el-table-fixed-column--right {
-    background-color: var(--rnm-table-fixed-hover-bg) !important;
+    background-color: var(--rnm-table-fixed-right-hover-bg, var(--el-table-row-hover-bg-color)) !important;
 }
 
 .el-dialog,
