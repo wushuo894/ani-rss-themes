@@ -9,18 +9,18 @@ AVIF，并提供 WebP 回退。
 
 | 角色       | 目录      | 导入地址                                                            |
 |------------|-----------|---------------------------------------------------------------------|
-| 夏目蓝     | `ai`      | `https://ani-rss-css.wushuo.top/sakura-no-toki-2/ai/index.css`      |
-| 本间心铃   | `honma`   | `https://ani-rss-css.wushuo.top/sakura-no-toki-2/honma/index.css`   |
-| 鸟谷真琴   | `makoto`  | `https://ani-rss-css.wushuo.top/sakura-no-toki-2/makoto/index.css`  |
-| 御樱禀     | `rin`     | `https://ani-rss-css.wushuo.top/sakura-no-toki-2/rin/index.css`     |
-| 冰川里奈   | `rina`    | `https://ani-rss-css.wushuo.top/sakura-no-toki-2/rina/index.css`    |
-| 夏目雫     | `shizuku` | `https://ani-rss-css.wushuo.top/sakura-no-toki-2/shizuku/index.css` |
-| 川内野优美 | `yuumi`   | `https://ani-rss-css.wushuo.top/sakura-no-toki-2/yuumi/index.css`   |
+| 夏目蓝     | `ai`      | `https://ani-rss-themes.wushuo.top/sakura-no-toki-2/ai/index.css`      |
+| 本间心铃   | `honma`   | `https://ani-rss-themes.wushuo.top/sakura-no-toki-2/honma/index.css`   |
+| 鸟谷真琴   | `makoto`  | `https://ani-rss-themes.wushuo.top/sakura-no-toki-2/makoto/index.css`  |
+| 御樱禀     | `rin`     | `https://ani-rss-themes.wushuo.top/sakura-no-toki-2/rin/index.css`     |
+| 冰川里奈   | `rina`    | `https://ani-rss-themes.wushuo.top/sakura-no-toki-2/rina/index.css`    |
+| 夏目雫     | `shizuku` | `https://ani-rss-themes.wushuo.top/sakura-no-toki-2/shizuku/index.css` |
+| 川内野优美 | `yuumi`   | `https://ani-rss-themes.wushuo.top/sakura-no-toki-2/yuumi/index.css`   |
 
 例如使用夏目蓝（`ai`）：
 
 ```css
-@import url("https://ani-rss-css.wushuo.top/sakura-no-toki-2/ai/index.css");
+@import url("https://ani-rss-themes.wushuo.top/sakura-no-toki-2/ai/index.css");
 ```
 
 ## 目录结构

@@ -87,6 +87,6 @@ const server = http.createServer((req, res) => {
 })
 
 server.listen(PORT, HOST, () => {
-    console.log(`➜ ani-rss-css dev server: http://127.0.0.1:${PORT}`)
+    console.log(`➜ ani-rss-themes dev server: http://127.0.0.1:${PORT}`)
     console.log(`➜ themes.json:            http://127.0.0.1:${PORT}/themes.json`)
 })

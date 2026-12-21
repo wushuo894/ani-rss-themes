@@ -20,7 +20,7 @@ pnpm build
 在 ANI-RSS 的「设置 → 基本设置 → 页面设置 → 自定义 CSS」中填入对应主题的 `@import` 地址即可：
 
 ```css
-@import url("https://ani-rss-css.wushuo.top/mygo/index.css");
+@import url("https://ani-rss-themes.wushuo.top/mygo/index.css");
 ```
 
 - 可同时导入多个文件，但建议一次只启用一个完整主题，避免样式互相覆盖。
@@ -29,7 +29,7 @@ pnpm build
 ## 目录结构
 
 ```text
-ani-rss-css/
+ani-rss-themes/
 ├── src/
 │   └── <theme-name>/
 │       ├── index.css      # 主题入口样式

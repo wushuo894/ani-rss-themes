@@ -815,14 +815,14 @@
     }
 
     (function initThemeMode() {
-        const saved = localStorage.getItem('ani-rss-css-theme');
+        const saved = localStorage.getItem('ani-rss-themes-theme');
         const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
         applyDarkMode(saved ? saved === 'dark' : prefersDark);
 
         $themeToggleBtn.addEventListener('click', () => {
             const next = !document.documentElement.classList.contains('dark');
             applyDarkMode(next);
-            localStorage.setItem('ani-rss-css-theme', next ? 'dark' : 'light');
+            localStorage.setItem('ani-rss-themes-theme', next ? 'dark' : 'light');
         });
     })();
 

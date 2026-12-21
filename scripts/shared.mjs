@@ -4,7 +4,7 @@ import path from 'node:path'
 export const ROOT_DIR = path.resolve(import.meta.dirname, '..')
 export const SRC_DIR = path.join(ROOT_DIR, 'src')
 export const DIST_DIR = path.join(ROOT_DIR, 'dist')
-export const DEFAULT_THEME_BASE_URL = 'https://ani-rss-css.wushuo.top'
+export const DEFAULT_THEME_BASE_URL = 'https://ani-rss-themes.wushuo.top'
 
 /** 解析 .env / .env.local 中的键值对（后者优先，环境变量优先级最高） */
 function readEnvFile(filePath) {
