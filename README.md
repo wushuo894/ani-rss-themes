@@ -1,4 +1,4 @@
-# ANI-RSS Custom CSS
+# ani-rss-themes
 
 这里收集了可直接用于 ANI-RSS 的自定义 CSS 主题。所有主题按英文目录存放在 `src/` 下，每个主题入口统一为 `index.css`
 ，静态资源放在各自主题的 `assets/` 目录中。
